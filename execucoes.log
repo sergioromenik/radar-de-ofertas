@@ -1,0 +1,10 @@
+2026-12-11 23:55:03 == coleta rapida 2026-12-11 23:55:03: promobit, pelando, zoom, kabum
+2026-12-11 23:55:33 Promobit: 311 ofertas, 342 cupons
+2026-12-11 23:55:33   HTTP 403 em https://www.pelando.com.br/recentes
+2026-12-11 23:55:34   HTTP 403 em https://www.pelando.com.br/mais-quentes
+2026-12-11 23:55:34 Pelando: 0 ofertas
+2026-12-11 23:55:41 Zoom: 90 produtos, 90 com histórico de 12 meses
+2026-12-11 23:55:48 KaBuM: 689 produtos
+2026-12-11 23:55:48 Vínculo Zoom: 0 buscas, 0 produtos encontrados; 76 vínculos com histórico (1344 na fila)
+2026-12-11 23:55:48 == fim da coleta rapida em 0.8 min, 30 requisições, 10 MB baixados
+2026-12-11 23:55:49 Painel: 2407 ofertas {'real': 30, 'bug': 1, 'boa': 80, 'normal': 1474, 'comunidade': 82, 'sem_hist': 702, 'isca': 38}, 509 cupons -> /home/runner/work/radar-de-ofertas/radar-de-ofertas/painel.html
