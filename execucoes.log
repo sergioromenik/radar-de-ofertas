@@ -1,0 +1,24 @@
+2026-12-19 08:04:00 == coleta rapida 2026-12-19 08:04:00: promobit, pelando, zoom, kabum
+2026-12-19 08:04:12   HTTP 403 em https://www.promobit.com.br/promocoes/loja/magazine-luiza/
+2026-12-19 08:04:12   Promobit: loja "magazine-luiza" não encontrada
+2026-12-19 08:04:13   HTTP 403 em https://www.promobit.com.br/promocoes/loja/kabum/
+2026-12-19 08:04:13   Promobit: loja "kabum" não encontrada
+2026-12-19 08:04:16   HTTP 403 em https://www.promobit.com.br/promocoes/loja/ifood/
+2026-12-19 08:04:16   Promobit: loja "ifood" não encontrada
+2026-12-19 08:04:20   HTTP 403 em https://www.promobit.com.br/promocoes/loja/americanas/
+2026-12-19 08:04:20   Promobit: loja "americanas" não encontrada
+2026-12-19 08:04:22   HTTP 403 em https://www.promobit.com.br/promocoes/loja/carrefour/
+2026-12-19 08:04:22   Promobit: loja "carrefour" não encontrada
+2026-12-19 08:04:23   HTTP 403 em https://www.promobit.com.br/promocoes/loja/netshoes/
+2026-12-19 08:04:23   Promobit: loja "netshoes" não encontrada
+2026-12-19 08:04:24   HTTP 403 em https://www.promobit.com.br/promocoes/loja/samsung/
+2026-12-19 08:04:24   Promobit: loja "samsung" não encontrada
+2026-12-19 08:04:24 Promobit: 266 ofertas, 154 cupons
+2026-12-19 08:04:25   HTTP 403 em https://www.pelando.com.br/recentes
+2026-12-19 08:04:26   HTTP 403 em https://www.pelando.com.br/mais-quentes
+2026-12-19 08:04:26 Pelando: 0 ofertas
+2026-12-19 08:04:32 Zoom: 89 produtos, 89 com histórico de 12 meses
+2026-12-19 08:04:39 KaBuM: 691 produtos
+2026-12-19 08:04:39 Vínculo Zoom: 0 buscas, 0 produtos encontrados; 99 vínculos com histórico (804 na fila)
+2026-12-19 08:04:39 == fim da coleta rapida em 0.7 min, 22 requisições, 8 MB baixados
+2026-12-19 08:04:40 Painel: 2835 ofertas {'real': 33, 'boa': 53, 'normal': 1406, 'comunidade': 104, 'sem_hist': 1196, 'isca': 43}, 393 cupons -> /home/runner/work/radar-de-ofertas/radar-de-ofertas/painel.html
