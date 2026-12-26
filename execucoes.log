@@ -1,0 +1,30 @@
+2026-12-26 04:50:49 == coleta completa 2026-12-26 04:50:49: promobit, pelando, zoom, kabum, keepa, keepa_gratis
+2026-12-26 04:50:57   HTTP 403 em https://www.promobit.com.br/promocoes/loja/amazon/
+2026-12-26 04:50:57   Promobit: loja "amazon" não encontrada
+2026-12-26 04:51:01   HTTP 403 em https://www.promobit.com.br/promocoes/loja/magazine-luiza/
+2026-12-26 04:51:01   Promobit: loja "magazine-luiza" não encontrada
+2026-12-26 04:51:02   HTTP 403 em https://www.promobit.com.br/promocoes/loja/kabum/
+2026-12-26 04:51:02   Promobit: loja "kabum" não encontrada
+2026-12-26 04:51:07   HTTP 403 em https://www.promobit.com.br/promocoes/loja/ifood/
+2026-12-26 04:51:07   Promobit: loja "ifood" não encontrada
+2026-12-26 04:51:09   HTTP 403 em https://www.promobit.com.br/promocoes/loja/shopee/
+2026-12-26 04:51:09   Promobit: loja "shopee" não encontrada
+2026-12-26 04:51:10   HTTP 403 em https://www.promobit.com.br/promocoes/loja/casas-bahia/
+2026-12-26 04:51:10   Promobit: loja "casas-bahia" não encontrada
+2026-12-26 04:51:13   HTTP 403 em https://www.promobit.com.br/promocoes/loja/carrefour/
+2026-12-26 04:51:13   Promobit: loja "carrefour" não encontrada
+2026-12-26 04:51:14   HTTP 403 em https://www.promobit.com.br/promocoes/loja/netshoes/
+2026-12-26 04:51:14   Promobit: loja "netshoes" não encontrada
+2026-12-26 04:51:16   HTTP 403 em https://www.promobit.com.br/promocoes/loja/samsung/
+2026-12-26 04:51:16   Promobit: loja "samsung" não encontrada
+2026-12-26 04:51:16 Promobit: 226 ofertas, 92 cupons
+2026-12-26 04:51:17   HTTP 403 em https://www.pelando.com.br/recentes
+2026-12-26 04:51:18   HTTP 403 em https://www.pelando.com.br/mais-quentes
+2026-12-26 04:51:18 Pelando: 0 ofertas
+2026-12-26 04:52:06 Zoom: 380 produtos, 380 com histórico de 12 meses
+2026-12-26 04:52:22 KaBuM: 1385 produtos
+2026-12-26 04:52:22 Keepa: sem chave da API, Amazon fica só via Zoom e Promobit
+2026-12-26 04:52:22 Keepa grátis: arquivo lido em 02/11, mais velho que 7 dias; pulando
+2026-12-26 04:57:42 Vínculo Zoom: 250 buscas, 12 produtos encontrados; 101 vínculos com histórico (323 na fila)
+2026-12-26 04:57:42 == fim da coleta completa em 6.9 min, 330 requisições, 106 MB baixados
+2026-12-26 04:57:43 Painel: 2581 ofertas {'real': 43, 'boa': 62, 'normal': 1515, 'comunidade': 80, 'sem_hist': 836, 'isca': 45}, 328 cupons -> /home/runner/work/radar-de-ofertas/radar-de-ofertas/painel.html
