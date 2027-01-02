@@ -1,0 +1,35 @@
+2027-01-02 07:37:55 == coleta rapida 2027-01-02 07:37:55: promobit, pelando, zoom, kabum
+2027-01-02 07:37:56   HTTP 403 em https://api.promobit.com.br/offers?sort=latest
+2027-01-02 07:37:57   HTTP 403 em https://www.promobit.com.br/promocoes/loja/amazon/
+2027-01-02 07:37:57   Promobit: loja "amazon" não encontrada
+2027-01-02 07:37:58   HTTP 403 em https://www.promobit.com.br/promocoes/loja/mercado-livre/
+2027-01-02 07:37:58   Promobit: loja "mercado-livre" não encontrada
+2027-01-02 07:37:59   HTTP 403 em https://www.promobit.com.br/promocoes/loja/magazine-luiza/
+2027-01-02 07:37:59   Promobit: loja "magazine-luiza" não encontrada
+2027-01-02 07:38:01   HTTP 403 em https://www.promobit.com.br/promocoes/loja/kabum/
+2027-01-02 07:38:01   Promobit: loja "kabum" não encontrada
+2027-01-02 07:38:03   HTTP 403 em https://www.promobit.com.br/promocoes/loja/aliexpress/
+2027-01-02 07:38:03   Promobit: loja "aliexpress" não encontrada
+2027-01-02 07:38:04   HTTP 403 em https://www.promobit.com.br/promocoes/loja/ifood/
+2027-01-02 07:38:04   Promobit: loja "ifood" não encontrada
+2027-01-02 07:38:05   HTTP 403 em https://www.promobit.com.br/promocoes/loja/shopee/
+2027-01-02 07:38:05   Promobit: loja "shopee" não encontrada
+2027-01-02 07:38:06   HTTP 403 em https://www.promobit.com.br/promocoes/loja/casas-bahia/
+2027-01-02 07:38:06   Promobit: loja "casas-bahia" não encontrada
+2027-01-02 07:38:08   HTTP 403 em https://www.promobit.com.br/promocoes/loja/americanas/
+2027-01-02 07:38:08   Promobit: loja "americanas" não encontrada
+2027-01-02 07:38:09   HTTP 403 em https://www.promobit.com.br/promocoes/loja/carrefour/
+2027-01-02 07:38:09   Promobit: loja "carrefour" não encontrada
+2027-01-02 07:38:10   HTTP 403 em https://www.promobit.com.br/promocoes/loja/netshoes/
+2027-01-02 07:38:10   Promobit: loja "netshoes" não encontrada
+2027-01-02 07:38:12   HTTP 403 em https://www.promobit.com.br/promocoes/loja/samsung/
+2027-01-02 07:38:12   Promobit: loja "samsung" não encontrada
+2027-01-02 07:38:12 Promobit: 0 ofertas, 0 cupons
+2027-01-02 07:38:12   HTTP 403 em https://www.pelando.com.br/recentes
+2027-01-02 07:38:13   HTTP 403 em https://www.pelando.com.br/mais-quentes
+2027-01-02 07:38:13 Pelando: 0 ofertas
+2027-01-02 07:38:17 Zoom: 80 produtos, 80 com histórico de 12 meses
+2027-01-02 07:38:25 KaBuM: 688 produtos
+2027-01-02 07:38:25 Vínculo Zoom: 0 buscas, 0 produtos encontrados; 72 vínculos com histórico (0 na fila)
+2027-01-02 07:38:25 == fim da coleta rapida em 0.5 min, 11 requisições, 6 MB baixados
+2027-01-02 07:38:26 Painel: 1761 ofertas {'real': 21, 'boa': 34, 'normal': 1484, 'isca': 46, 'sem_hist': 176}, 281 cupons -> /home/runner/work/radar-de-ofertas/radar-de-ofertas/painel.html
